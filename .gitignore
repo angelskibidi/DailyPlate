@@ -1,0 +1,24 @@
+# macOS and per-user Xcode state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Local builds and test output
+.build/
+.swiftpm/
+DerivedData/
+build/
+*.xcresult
+__pycache__/
+
+# Local credentials and signing materials
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.p8
+
+# Local app data
+*.store
+*.store-shm
+*.store-wal

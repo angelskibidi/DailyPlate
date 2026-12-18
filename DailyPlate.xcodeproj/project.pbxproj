@@ -1,0 +1,296 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+
+	};
+	objectVersion = 56;
+	objects = {
+		0000000000000000000000BE = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProduceFood.swift; sourceTree = "<group>"; };
+		0000000000000000000000BF = { isa = PBXBuildFile; fileRef = 0000000000000000000000BE; };
+		0000000000000000000000C0 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USDALookup.swift; sourceTree = "<group>"; };
+		0000000000000000000000C1 = { isa = PBXBuildFile; fileRef = 0000000000000000000000C0; };
+		0000000000000000000000C2 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightRecord.swift; sourceTree = "<group>"; };
+		0000000000000000000000C3 = { isa = PBXBuildFile; fileRef = 0000000000000000000000C2; };
+		0000000000000000000000C4 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProducePicker.swift; sourceTree = "<group>"; };
+		0000000000000000000000C5 = { isa = PBXBuildFile; fileRef = 0000000000000000000000C4; };
+		0000000000000000000000C6 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightView.swift; sourceTree = "<group>"; };
+		0000000000000000000000C7 = { isa = PBXBuildFile; fileRef = 0000000000000000000000C6; };
+		000000000000000000000064 = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000068; buildPhases = (000000000000000000000067,); buildRules = (); dependencies = (00000000000000000000006C,); name = DailyPlateUITests; productName = DailyPlateUITests; productReference = 00000000000000000000006B; productType = "com.apple.product-type.bundle.ui-testing"; };
+		000000000000000000000065 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000066 = { isa = PBXBuildFile; fileRef = 000000000000000000000065; };
+		00000000000000000000006E = { isa = PBXGroup; children = (000000000000000000000065,); path = UITests; sourceTree = "<group>"; };
+		000000000000000000000067 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000066,); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000006B = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = DailyPlateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000006C = { isa = PBXTargetDependency; target = 000000000000000000000002; targetProxy = 00000000000000000000006D; };
+		00000000000000000000006D = { isa = PBXContainerItemProxy; containerPortal = 000000000000000000000001; proxyType = 1; remoteGlobalIDString = 000000000000000000000002; remoteInfo = DailyPlate; };
+		000000000000000000000068 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000069, 00000000000000000000006A,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000069 = { isa = XCBuildConfiguration; name = Debug; buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.local.dailyplate.uitests;
+				PRODUCT_NAME = DailyPlateUITests;
+				TEST_TARGET_NAME = DailyPlate;
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "macosx iphoneos iphonesimulator";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			}; };
+		00000000000000000000006A = { isa = XCBuildConfiguration; name = Release; buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.local.dailyplate.uitests;
+				PRODUCT_NAME = DailyPlateUITests;
+				TEST_TARGET_NAME = DailyPlate;
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "macosx iphoneos iphonesimulator";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			}; };
+		00000000000000000000002E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ProductLookup.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002F = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000002E;
+		};
+		00000000000000000000001E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Food.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000028 = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000001E;
+		};
+		00000000000000000000001F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DiaryEntry.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000029 = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000001F;
+		};
+		000000000000000000000020 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DiaryView.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002A = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000020;
+		};
+		000000000000000000000021 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DailyPlateApp.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002B = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000021;
+		};
+		000000000000000000000022 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FoodEditor.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002C = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000022;
+		};
+		000000000000000000000023 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BarcodeLookup.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002D = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000023;
+		};
+		000000000000000000000024 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = Mac.entitlements;
+			sourceTree = "<group>";
+		};
+		000000000000000000000025 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = DailyPlate.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000001 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 00000000000000000000000A;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = 000000000000000000000003;
+			productRefGroup = 000000000000000000000006;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000002, 000000000000000000000064,);
+		};
+		000000000000000000000002 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000B;
+			buildPhases = (000000000000000000000007, 000000000000000000000008, 000000000000000000000009,);
+			buildRules = ();
+			dependencies = ();
+			name = DailyPlate;
+			productName = DailyPlate;
+			productReference = 000000000000000000000025;
+			productType = com.apple.product-type.application;
+		};
+		000000000000000000000003 = {
+			isa = PBXGroup;
+			children = (000000000000000000000004, 000000000000000000000005, 00000000000000000000006E, 000000000000000000000006,);
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 = {
+			isa = PBXGroup;
+			children = (000000000000000000000020, 000000000000000000000021, 000000000000000000000022, 000000000000000000000023, 000000000000000000000024, 0000000000000000000000C4, 0000000000000000000000C6,);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 = {
+			isa = PBXGroup;
+			children = (00000000000000000000001E, 00000000000000000000001F, 00000000000000000000002E, 0000000000000000000000BE, 0000000000000000000000C0, 0000000000000000000000C2,);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 = {
+			isa = PBXGroup;
+			children = (000000000000000000000025, 00000000000000000000006B,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000028, 000000000000000000000029, 00000000000000000000002A, 00000000000000000000002B, 00000000000000000000002C, 00000000000000000000002D, 00000000000000000000002F, 0000000000000000000000BF, 0000000000000000000000C1, 0000000000000000000000C3, 0000000000000000000000C5, 0000000000000000000000C7,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000008 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000009 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000000C, 00000000000000000000000D,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000000E, 00000000000000000000000F,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				ENABLE_TESTABILITY = NO;
+			};
+			name = Release;
+		};
+		00000000000000000000000E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = DailyPlate;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.local.dailyplate;
+				MARKETING_VERSION = 0.1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = -;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = App/Mac.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Daily Plate";
+				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.healthcare-fitness;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan the barcode on a food package to look up its nutrition label.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				SUPPORTED_PLATFORMS = "macosx iphoneos iphonesimulator";
+				SDKROOT = auto;
+				SUPPORTS_MACCATALYST = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		00000000000000000000000F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = DailyPlate;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.local.dailyplate;
+				MARKETING_VERSION = 0.1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = -;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = App/Mac.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Daily Plate";
+				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.healthcare-fitness;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan the barcode on a food package to look up its nutrition label.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				SUPPORTED_PLATFORMS = "macosx iphoneos iphonesimulator";
+				SDKROOT = auto;
+				SUPPORTS_MACCATALYST = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+	};
+	rootObject = 000000000000000000000001;
+}
